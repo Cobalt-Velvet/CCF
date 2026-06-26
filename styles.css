@@ -1,0 +1,202 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  margin: 0;
+  background-color: #222222;
+  color: #ffffff;
+}
+
+/* 왼쪽 절반: 시계 + 캘린더를 그 중앙에 */
+.left-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.clock-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+#digital-clock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#digital-clock .time {
+  font-size: 9.7rem;
+  color: #ffffff;
+  line-height: 1;
+}
+
+#digital-clock .meridiem {
+  font-size: 1.5rem;
+  color: #cccccc;
+}
+
+/* 모니터 비율에 영향받지 않도록 고정 폭 */
+.calendar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22rem;
+}
+
+.month-year {
+  font-size: 1.3rem;
+  color: #23D18B
+}
+
+.calendar {
+  flex: 1;
+  font-size: 0.7rem;
+  background-color: #222222;
+  border-radius: 8px;
+  color: #ffffff;
+}
+
+.calendar .days-of-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  padding: 8px 0;
+  font-weight: bold;
+  text-align: center;
+}
+
+.calendar .days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+/* 모든 날짜 칸을 정사각형으로 만들어 원이 찌그러지지 않도록 */
+.calendar .days span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  text-align: center;
+}
+
+.calendar .days span:nth-child(7n) {
+  color: #F31559;
+}
+
+.calendar .days span:nth-child(7n-1) {
+  color: #9288F8;
+}
+
+.calendar .days span.other-month {
+  color: #7D7463;
+}
+
+/* 오늘 표시: 정확한 원 + 보색 + 볼드 + 큰 글씨 */
+.calendar .days span.current-day {
+  background-color: #E8FFCE;
+  border-radius: 50%;
+  color: #170031;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.calendar .month-year {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* 오른쪽 절반: 아트 + 정보 묶음을 그 중앙에 */
+.fetch-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* 아트가 위, 정보가 아래. 둘은 왼쪽 정렬로 한 묶음 */
+.fetch-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: "Cascadia Code", "Consolas", "Courier New", monospace;
+}
+
+.fetch-art {
+  margin: 0 0 14px 0;
+  color: var(--logo, #3B8EEA);
+  font-size: 1.2rem;
+  line-height: 1.15;
+  white-space: pre;
+}
+
+.fetch-info {
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.fetch-title {
+  font-weight: bold;
+  color: var(--accent, #23D18B);
+  margin-bottom: 4px;
+}
+
+.fetch-rule {
+  height: 1px;
+  background-color: #ffffff;
+  opacity: 0.25;
+  margin-bottom: 8px;
+}
+
+.fetch-list {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 16px;
+  row-gap: 3px;
+}
+
+.fetch-list .label {
+  font-weight: bold;
+  white-space: nowrap;
+  color: var(--accent, #23D18B);
+}
+
+.fetch-list .value {
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.fetch-list .pct-low {
+  color: #23D18B;
+}
+
+.fetch-list .pct-mid {
+  color: #E5E510;
+}
+
+.fetch-list .pct-high {
+  color: #F14C4C;
+}
+
+.fetch-swatches {
+  margin-top: 12px;
+}
+
+.fetch-swatches .swatch-row {
+  display: flex;
+}
+
+.fetch-swatches .swatch {
+  width: 1.1rem;
+  height: 1.1rem;
+}

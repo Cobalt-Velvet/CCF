@@ -1,0 +1,54 @@
+{
+  "contentrating": "Everyone",
+  "description": "시계와 달력, 그리고 neofetch 형태의 시스템 정보 패널입니다. OS, Display, GPU, Locale은 시작 시 자동 감지되고, CPU 모델/Memory/Disk는 정적 기본값으로 직접 수정할 수 있습니다. 항목에 {os}, {display}, {cores}, {gpu}, {locale}, {timezone} 토큰을 쓸 수 있고, 빈 항목은 표시되지 않습니다. ASCII 아트는 ASCII 항목에서 줄바꿈을 \\n 으로 입력해 바꿀 수 있습니다.",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "fetchtitle": {
+        "order": 1,
+        "text": "Fetch 제목",
+        "type": "textinput",
+        "value": "user@desktop"
+      },
+      "fetchaccent": {
+        "order": 2,
+        "text": "Fetch 강조 색 (제목/라벨)",
+        "type": "color",
+        "value": "0.137 0.820 0.545"
+      },
+      "fetchlogo": {
+        "order": 3,
+        "text": "Fetch 로고 색 (ASCII 아트)",
+        "type": "color",
+        "value": "0.231 0.557 0.918"
+      },
+      "fetchart": {
+        "order": 4,
+        "text": "ASCII 아트 (줄바꿈 \\n, 비우면 기본 로고)",
+        "type": "textinput",
+        "value": ""
+      },
+      "fetchrow1": { "order": 5, "text": "항목 1", "type": "textinput", "value": "OS: {os}" },
+      "fetchrow2": { "order": 6, "text": "항목 2", "type": "textinput", "value": "Display: {display}" },
+      "fetchrow3": { "order": 7, "text": "항목 3", "type": "textinput", "value": "CPU: AMD Ryzen 7 7800X3D ({cores})" },
+      "fetchrow4": { "order": 8, "text": "항목 4", "type": "textinput", "value": "GPU: {gpu}" },
+      "fetchrow5": { "order": 9, "text": "항목 5", "type": "textinput", "value": "Memory: 32 GiB" },
+      "fetchrow6": { "order": 10, "text": "항목 6", "type": "textinput", "value": "Disk (C:\\): 930.5 GiB - NTFS" },
+      "fetchrow7": { "order": 11, "text": "항목 7", "type": "textinput", "value": "Locale: {locale}" },
+      "fetchrow8": { "order": 12, "text": "항목 8", "type": "textinput", "value": "" },
+      "fetchrow9": { "order": 13, "text": "항목 9", "type": "textinput", "value": "" },
+      "fetchrow10": { "order": 14, "text": "항목 10", "type": "textinput", "value": "" },
+      "fetchrow11": { "order": 15, "text": "항목 11", "type": "textinput", "value": "" },
+      "fetchrow12": { "order": 16, "text": "항목 12", "type": "textinput", "value": "" }
+    }
+  },
+  "preview": "preview.jpg",
+  "ratingsex": "none",
+  "ratingviolence": "none",
+  "tags": ["Unspecified"],
+  "title": "Clock, Calendar, Fetch",
+  "type": "web",
+  "version": 1,
+  "workshopid": "3011177723",
+  "workshopurl": "steam://url/CommunityFilePage/3011177723"
+}
